@@ -1,0 +1,6 @@
+[submodule "ThirdParty/libchdr"]
+	path = ThirdParty/libchdr
+	url = https://github.com/rtissera/libchdr
+[submodule "Sources/mednafen/mednafen-src"]
+	path = Sources/mednafen/mednafen-src
+	url = https://github.com/Provenance-Emu/mednafen-git.git
